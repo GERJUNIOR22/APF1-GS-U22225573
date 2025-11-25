@@ -1,0 +1,35 @@
+name: Integración y entrega continua
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    env:
+      NOMBRES: "Juan Carlos"      # <--- ¡PON TU NOMBRE AQUI!
+      APELLIDOS: "Pérez López"    # <--- ¡PON TUS APELLIDOS AQUI!
+      EDAD: "25"                  # <--- ¡PON TU EDAD AQUI!
+      VERSION_PROYECTO: "3.0"
+
+    steps:
+    - name: presentación
+      run: |
+        echo "Hola, mi nombre es $NOMBRES $APELLIDOS"
+        echo "Tengo $EDAD años"
+
+    - name: datos generales
+      run: echo "Carrera de Ingeniería de Sistemas"
+
+    - name: variables de entorno secretas
+      env:
+        SECRET_USER: ${{ secrets.USER_SECRET }}
+        SECRET_PASSWORD: ${{ secrets.PASSWORD_SECRET }}
+      run: |
+        echo "user: $SECRET_USER"
+        echo "password: $SECRET_PASSWORD"
+
+    - name: variables abiertas
+      run: echo "Versión del proyecto: $VERSION_PROYECTO"
