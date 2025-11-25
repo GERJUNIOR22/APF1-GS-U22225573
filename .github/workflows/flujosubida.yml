@@ -32,4 +32,5 @@ jobs:
         echo "password: $SECRET_PASSWORD"
 
     - name: variables abiertas
-      run: echo "Versión del proyecto: $VERSION_PROYECTO"
+      run: |
+        echo "Versión del proyecto: $VERSION_PROYECTO"
