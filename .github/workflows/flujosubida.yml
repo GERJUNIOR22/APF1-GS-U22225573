@@ -9,9 +9,9 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      NOMBRES: "Juan Carlos"      # <--- ¡PON TU NOMBRE AQUI!
-      APELLIDOS: "Pérez López"    # <--- ¡PON TUS APELLIDOS AQUI!
-      EDAD: "25"                  # <--- ¡PON TU EDAD AQUI!
+      NOMBRES: "GERMAN"
+      APELLIDOS: "NISAMA"
+      EDAD: "25"
       VERSION_PROYECTO: "3.0"
 
     steps:
